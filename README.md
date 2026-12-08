@@ -80,8 +80,14 @@ If you would like to collaborate on Physical AI or autonomous robotics, particip
 **Richard Minsoo Go**  
 Statera Working Group
 
-**Research Contact:**  
-gominsoo888@gmail.com
+**Personal / Research Contact:**  
+[gominsoo888@gmail.com](mailto:gominsoo888@gmail.com)
+
+**Professional / Business Contact (Hills Robotics):**  
+[minsoo.go@hillslogis.com](mailto:minsoo.go@hillslogis.com)
+
+**LinkedIn:**  
+[Richard Minsoo Go](https://www.linkedin.com/in/ACoAAE9zpOEBysVwMVitPiTSBZFTYakIHHJ9yEo)
 
 ---
 
